@@ -256,8 +256,8 @@ Primary resource that I follow. Covers the fundamentals, from basic neural nets 
 Because AI agents are a hot topic at time of writing. And agentic engineering roles are in-demand.
 
 ### Unit 1. Introduction to Agents
-1. [ ] Final Quiz
-2. [ ] Building your First AI Agent
+1. [X] Final Quiz
+2. [X] Building your First AI Agent
 ### Unit 2.1. The smolagents Framework
 1. [ ] Final Quiz
 2. [ ] Building an Agent with smolagents
