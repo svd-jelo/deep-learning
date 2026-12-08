@@ -6,3 +6,4 @@ references
 index.html
 data
 __pycache__
+.env
