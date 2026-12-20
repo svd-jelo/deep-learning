@@ -20,7 +20,7 @@ def fetch_data2(delay):
 
 async def main():
     print("Starting main")
-    
+
     # Schedule two tasks concurrently
     task1 = asyncio.create_task(fetch_data(2))
     task2 = asyncio.create_task(fetch_data(3))
