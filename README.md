@@ -259,18 +259,18 @@ Because AI agents are a hot topic at time of writing. And agentic engineering ro
 1. [X] Final Quiz
 2. [X] Building your First AI Agent
 ### Unit 2.1. The smolagents Framework
-1. [ ] Final Quiz
-2. [ ] Building an Agent with smolagents
+1. [X] Final Quiz
+2. [X] Building an Agent with smolagents
 ### Unit 2.2. The LlamaIndex Framework
-1. [ ] Using Agents in LlamaIndex
-2. [ ] Creating Agentic Workflows in LlamaIndex
+1. [X] Using Agents in LlamaIndex
+2. [X] Creating Agentic Workflows in LlamaIndex
 ### Unit 2.3. The LangGraph Framework
-1. [ ] Building Your First LangGraph
-2. [ ] Document Analysis Graph
+1. [X] Building Your First LangGraph
+2. [X] Document Analysis Graph
 ### Unit 3. Use Case for Agentic RAG
-1. [ ] Creating a RAG Tool for Guest Stories
-2. [ ] Building and Integrating Tools for Your Agent
-3. [ ] Creating Your Gala Agent
+1. [X] Creating a RAG Tool for Guest Stories
+2. [X] Building and Integrating Tools for Your Agent
+3. [X] Creating Your Gala Agent
 ### Unit 4. Final Project - Create, Test, and Certify Your Agent
 1. [ ] Build AI Agent
 2. [ ] Validate, Test, and Certify
